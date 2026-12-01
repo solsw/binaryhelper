@@ -16,8 +16,6 @@ go get github.com/solsw/binaryhelper
 import "github.com/solsw/binaryhelper"
 ```
 
-For the GitLab module, use `github.com/solsw/binaryhelper` in both the install command and the import.
-
 ## API
 
 ### CopyFixed
